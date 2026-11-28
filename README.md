@@ -16,6 +16,7 @@ Valores do **pote inteiro** (~470 ml), estimados. Se dividir o pote em porções
 | [Limão-siciliano com manjericão](receitas/limao-siciliano-manjericao.md) | Frozen yogurt | 400 | 49 g | 16 g | 15 g | 1 g | 470 ml |
 | [Manga](receitas/manga.md) | Sorvete | 495 | 49 g | 47 g | 12 g | 3 g | 465 ml |
 | [Manga com coco](receitas/manga-com-coco.md) | Sorvete | 600 | 49 g | 48 g | 24 g | 4 g | 465 ml |
+| [Morango com leite em pó](receitas/morango-com-leite-em-po.md) | Sorvete | 495 | 49 g | 38 g | 15 g | 6 g | 470 ml |
 | [Pêssego](receitas/pessego.md) | Sorvete | 425 | 49 g | 30 g | 11 g | 1 g | 470 ml |
 
 Carboidratos sem as fibras, como nos rótulos brasileiros.

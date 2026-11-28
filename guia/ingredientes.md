@@ -12,12 +12,14 @@ Valores de referência usados nos cálculos nutricionais, ingredientes de marca 
 | Leite integral | 100 ml | 60 | 3,1 | 4,7 | 3,0 | 0 | Tabela |
 | Leite desnatado | 100 ml | 35 | 3,1 | 4,8 | 0,2 | 0 | Tabela |
 | Leite em pó desnatado | 100 g | 362 | 34,7 | 53,0 | 0,9 | 0 | Tabela |
+| Leite em pó integral | 100 g | 497 | 25,4 | 39,2 | 26,9 | 0 | Tabela |
 | Iogurte natural desnatado, sem açúcar | 100 g | 41 | 3,8 | 5,8 | 0,3 | 0 | Tabela |
 | Iogurte natural integral, sem açúcar | 100 g | 51 | 4,1 | 1,9 | 3,0 | 0 | Tabela |
 | Figo em calda Tozzi, drenado | 100 g | 174 | 0 | 44 | 0 | 4 | Rótulo |
 | Banana nanica madura | 100 g | 92 | 1,4 | 21,9 | 0,1 | 1,9 | Tabela |
 | Pêssego em calda zero adição de açúcar Schramm | 100 g | 23 | 0 | 5,7 | 0 | 0 | Rótulo |
 | Manga Palmer | 100 g | 72 | 0,4 | 17,8 | 0,2 | 1,6 | Tabela |
+| Morango | 100 g | 30 | 0,9 | 5,1 | 0,3 | 1,7 | Tabela |
 | Leite de coco tradicional | 100 ml | 190 | 1,2 | 2,2 | 19,5 | 0 | Estimado |
 | Coco ralado sem açúcar (desidratado) | 5 g | 33 | 0,3 | 0,4 | 3,2 | 0,8 | Tabela |
 | Cacau solúvel 100% Dr. Oetker | 100 g | 334 | 24 | 17 | 12 | 31 | Rótulo |
@@ -61,15 +63,17 @@ Valores de referência usados nos cálculos nutricionais, ingredientes de marca 
 
 ### Fontes dos valores de tabela
 
-Conferidos em 2026-11-25. Na TACO, a fibra foi descontada do carboidrato.
+Conferidos em 2026-11-25 (morango e leite em pó integral em 2026-11-28). Na TACO, a fibra foi descontada do carboidrato.
 
 | Ingrediente | Fonte |
 |---|---|
 | Iogurte natural integral | TACO, 4ª ed., "Iogurte, natural" (nº 448) |
 | Iogurte natural desnatado | TACO, 4ª ed., "Iogurte, natural, desnatado" (nº 449) |
 | Leite em pó desnatado | TACO, 4ª ed., "Leite, de vaca, desnatado, pó" (nº 456) |
+| Leite em pó integral | TACO, 4ª ed., "Leite, de vaca, integral, pó" (nº 459) |
 | Banana nanica | TACO, 4ª ed., "Banana, nanica, crua" (nº 179) |
 | Manga Palmer | TACO, 4ª ed., "Manga, Palmer, crua" (nº 229) |
+| Morango | TACO, 4ª ed., "Morango, cru" (nº 239) |
 | Nozes | TACO, 4ª ed., "Noz, crua" (nº 597) |
 | Biscoito de maisena | TACO, 4ª ed., "Biscoito, doce, maisena" (nº 8) |
 | Extrato de baunilha | USDA FoodData Central, "Vanilla extract" (FDC 173471) |
@@ -85,6 +89,7 @@ Conferidos em 2026-11-25. Na TACO, a fibra foi descontada do carboidrato.
 | Ingrediente | Medida | Peso aproximado |
 |---|---|---|
 | Leite em pó desnatado | 1 colher de sopa | ~6,5 g |
+| Leite em pó integral | 1 colher de sopa rasa | ~7–8 g (estimado) |
 | Cacau em pó | 1 colher de sopa rasa | ~5–6 g (estimado). O rótulo da Dr. Oetker considera 10 g por colher, provavelmente cheia |
 | Eritritol | 1 colher de sopa | ~12 g |
 | Cream cheese | 1 colher de sopa | ~15 g |
