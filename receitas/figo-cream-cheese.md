@@ -12,7 +12,7 @@
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | **~660 kcal** | **~49 g** | ~79 g | ~15 g | ~6 g | ~470 ml |
 
-> Estimativa, com margem de cerca de 5–10%. Whey e figo conferidos no rótulo; leite semidesnatado estimado (rótulo ainda não conferido); cream cheese estimado (marca ainda não definida). Volume da base estimado.
+> Estimativa, com margem de cerca de 5–10%. Whey e figo conferidos no rótulo; leite semidesnatado com valor de tabela; cream cheese estimado (marca ainda não definida). Volume da base estimado.
 
 ## Ingredientes
 
@@ -20,7 +20,7 @@
 |---:|---|
 | 133 g | Figo em calda (Tozzi), drenado — pese só a fruta, sem a calda |
 | 60 g | Cream cheese light (4 colheres de sopa) |
-| 235 ml | Leite semidesnatado |
+| 235 ml | Leite semidesnatado (Ninho Levinho) |
 | 48 g | Whey Growth, sabor sorvete de creme |
 | 1 colher de chá | Extrato de baunilha |
 | ¼ de colher de chá | Goma xantana |
@@ -52,7 +52,7 @@
 |---|---|--:|--:|--:|--:|--:|---|
 | Figo em calda, drenado | 133 g | 231 | 0 | 58,5 | 0 | 5,3 | Rótulo |
 | Cream cheese light | 60 g | 116 | 4,8 | 3,2 | 9,2 | 0 | Estimado |
-| Leite semidesnatado | 235 ml | 99 | 7,5 | 11,0 | 2,8 | 0 | Estimado |
+| Leite semidesnatado | 235 ml | 99 | 7,5 | 11,0 | 2,8 | 0 | Tabela |
 | Whey | 48 g | 200 | 36,8 | 6,1 | 3,2 | 0 | Rótulo |
 | Extrato de baunilha | 1 colher de chá | 12 | 0 | 0,5 | 0 | 0 | Tabela |
 | Goma xantana | ¼ de colher de chá | 1 | 0 | 0 | 0 | 0,7 | Estimado |

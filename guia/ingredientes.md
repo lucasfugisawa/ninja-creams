@@ -10,7 +10,7 @@ Valores de referência usados nos cálculos nutricionais, ingredientes de marca 
 |---|---|--:|--:|--:|--:|--:|---|
 | Whey Growth, sabor sorvete de creme | 30 g | 125 | 23 | 3,8 | 2,0 | 0 | Rótulo |
 | Leite integral | 100 ml | 60 | 3,1 | 4,7 | 3,0 | 0 | Tabela |
-| Leite semidesnatado | 100 ml | 42 | 3,2 | 4,7 | 1,2 | 0 | Estimado |
+| Leite semidesnatado Ninho Levinho | 100 ml | 42 | 3,2 | 4,7 | 1,2 | 0 | Tabela |
 | Leite desnatado | 100 ml | 35 | 3,1 | 4,8 | 0,2 | 0 | Tabela |
 | Leite em pó desnatado | 100 g | 362 | 34,7 | 53,0 | 0,9 | 0 | Tabela |
 | Leite em pó integral | 100 g | 497 | 25,4 | 39,2 | 26,9 | 0 | Tabela |
@@ -56,7 +56,7 @@ Valores de referência usados nos cálculos nutricionais, ingredientes de marca 
 - **Pêssego Schramm:** o rótulo é **da fruta com a calda** (porção de 140 g = 2½ metades + 2 colheres de sopa de calda). Como a calda zero açúcar tem poucas calorias, a fruta drenada deve ter um pouco mais: até ~29 kcal por 100 g, ou ~+12 kcal por 200 g. **[Inferência]** Usamos o valor do rótulo.
 - **Cacau Dr. Oetker:** o rótulo indica **10 g por colher de sopa** (porção de 20 g = 2 colheres de sopa), o que deve corresponder a uma colher cheia. Com colher medidora rasa, são ~5–6 g **[Inferência]**; por isso as receitas informam o cacau em gramas.
 - **Manga Palmer:** valor de tabela (TACO) para a variedade Palmer, ~72 kcal por 100 g. Um valor genérico de manga (~62 kcal) subestima ~15 kcal por pote.
-- **Leite semidesnatado:** valor estimado a partir de base colaborativa (FatSecret, Ninho Levinho zero lactose); o rótulo da versão comum ainda não foi conferido. Varia entre versões: o Ninho Levinho A2 aparece na mesma base com 50 kcal e 2,1 g de gordura por 100 ml, o que somaria ~10–20 kcal por pote. Conferir no rótulo do produto usado.
+- **Leite semidesnatado Ninho Levinho:** versão comum (com lactose), longa vida. A embalagem ainda não foi conferida. O Levinho A2 e o leite em pó têm valores diferentes.
 - **Leite de coco tradicional:** marca ainda não definida. Valor estimado a partir de base colaborativa (FatSecret, Sococo: ~194 kcal por 100 ml, ~93% das calorias vindas da gordura). Varia bastante entre marcas e entre as versões tradicional e light; conferir no rótulo do produto usado.
 - **Iogurte natural integral:** valor da TACO. Rótulos de mercado costumam mostrar mais carboidrato (~4–5 g por 100 g); conferir no rótulo do produto usado.
 - **Cream cheese (light e tradicional):** estimados a partir de produtos típicos (~190 e ~290 kcal por 100 g). Variam bastante entre marcas.
@@ -65,7 +65,7 @@ Valores de referência usados nos cálculos nutricionais, ingredientes de marca 
 
 ### Fontes dos valores de tabela
 
-Conferidos em 2026-11-25 (morango e leite em pó integral em 2026-11-28). Na TACO, a fibra foi descontada do carboidrato.
+Conferidos em 2026-11-25 (morango e leite em pó integral em 2026-11-28; leite semidesnatado em 2026-12-01). Na TACO, a fibra foi descontada do carboidrato.
 
 | Ingrediente | Fonte |
 |---|---|
@@ -83,6 +83,7 @@ Conferidos em 2026-11-25 (morango e leite em pó integral em 2026-11-28). Na TAC
 | Suco de limão-siciliano | USDA FoodData Central, "Lemon juice, raw" (FDC 167747) |
 | Raspas de limão-siciliano | USDA FoodData Central, "Lemon peel, raw" (FDC 167749) |
 | Manjericão fresco | USDA FoodData Central, "Basil, fresh" (FDC 172232) |
+| Leite semidesnatado Ninho Levinho | Tabela do produto no [Pão de Açúcar](https://www.paodeacucar.com/produto/463526/leite-semi-desnatado-ninho-levinho-1l), versão com lactose, consultada em 2026-12-01. A página indica porção de 200 ml, mas os valores são compatíveis com 100 ml: a [Nestlé](https://www.receitasnestle.com.br/artigos/ninho-semidesnatado-levinhho-uht) dá 85 kcal, 6,4 g de proteína, 9,3 g de carboidratos e 2,6 g de gordura por 200 ml |
 | Leite integral e desnatado | Rótulos típicos de leite UHT brasileiro. A TACO não traz valores para leite fluido; a USDA dá ~61 kcal por 100 g para o integral (3,25% de gordura), coerente com o valor usado |
 | Eritritol | Poliol de ~0 kcal |
 
@@ -110,7 +111,7 @@ Conferidos em 2026-11-25 (morango e leite em pó integral em 2026-11-28). Na TAC
 | Figo em calda | Tozzi, lata de 850 g (400 g drenado) | 2026-10-25 | [foto](rotulos/figo-em-calda-tozzi--2026-10-25.webp) |
 | Pêssego em calda zero adição de açúcar | Schramm (rótulo da fruta com a calda) | 2026-10-25 | [foto](rotulos/pessego-em-calda-zero-schramm--2026-10-25.jpg) |
 | Cacau solúvel 100% | Dr. Oetker (ingrediente único: cacau solúvel) | 2026-10-25 | [foto](rotulos/cacau-soluvel-dr-oetker--2026-10-25.jpg) |
-| Leite semidesnatado | Ninho Levinho, longa vida (líquido); rótulo a conferir | — | — |
+| Leite semidesnatado | Ninho Levinho comum (com lactose), longa vida, líquido; embalagem a conferir | — | — |
 | Leite de coco tradicional | Vidro de 200 ml; marca a definir | — | — |
 | Goma xantana | 80 mesh, 100% pura | — | — |
 | Eritritol | Della Terra, 100% puro | — | — |

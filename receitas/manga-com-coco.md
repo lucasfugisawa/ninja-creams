@@ -12,7 +12,7 @@
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | **~610 kcal** | **~49 g** | ~48 g | ~25 g | ~4 g | ~465 ml |
 
-> Estimativa, com margem de cerca de 5–10%. Whey conferido no rótulo; manga com valor de tabela; leite semidesnatado estimado (rótulo ainda não conferido); leite de coco estimado (marca ainda não definida). Volume da base estimado.
+> Estimativa, com margem de cerca de 5–10%. Whey conferido no rótulo; manga e leite semidesnatado com valores de tabela; leite de coco estimado (marca ainda não definida). Volume da base estimado.
 
 ## Ingredientes
 
@@ -20,7 +20,7 @@
 |---:|---|
 | 180 g | Manga bem madura, de preferência Palmer (tem pouca fibra) |
 | 100 ml | Leite de coco tradicional — metade de um vidro de 200 ml |
-| 145 ml | Leite semidesnatado |
+| 145 ml | Leite semidesnatado (Ninho Levinho) |
 | 55 g | Whey Growth, sabor sorvete de creme |
 | ¼ de colher de chá | Goma xantana |
 | 1/16 de colher de chá | Sal (~0,3 g) |
@@ -49,7 +49,7 @@
 |---|---|--:|--:|--:|--:|--:|---|
 | Manga Palmer | 180 g | 130 | 0,7 | 32,0 | 0,4 | 2,9 | Tabela |
 | Leite de coco tradicional | 100 ml | 190 | 1,2 | 2,2 | 19,5 | 0 | Estimado |
-| Leite semidesnatado | 145 ml | 61 | 4,6 | 6,8 | 1,7 | 0 | Estimado |
+| Leite semidesnatado | 145 ml | 61 | 4,6 | 6,8 | 1,7 | 0 | Tabela |
 | Whey | 55 g | 229 | 42,2 | 7,0 | 3,7 | 0 | Rótulo |
 | Goma xantana | ¼ de colher de chá | 1 | 0 | 0 | 0 | 0,7 | Estimado |
 | Sal | 1/16 de colher de chá | 0 | 0 | 0 | 0 | 0 | — |
