@@ -54,7 +54,7 @@ Use uma receita existente como modelo ao criar uma nova.
 - **Receitas proteicas** (com whey): meta de **~48–50 g de proteína por pote**. Ajuste a quantidade de whey conforme a proteína dos outros ingredientes (cada 1 g de whey ≈ 0,77 g de proteína) e, se o whey mudar, complete o volume com o líquido da receita.
 - Quantidades sempre em **g, ml, colher de chá ou colher de sopa**. Nunca "um pouco de". Pitada de sal = **1/16 de colher de chá (~0,3 g)**.
 - **Colheres medidoras padrão, sempre rasas** (chá = 5 ml; sopa = 15 ml). Para pós leves, em que a colher é imprecisa (como o cacau), informe em gramas.
-- Fruta em calda: sempre **peso drenado**, sem a calda.
+- Fruta em calda: **peso drenado**, sem a calda. Exceção: se a receita usar a calda de propósito e o valor nutricional for do conjunto, diga "com a calda" e use o peso do conjunto.
 - **Programa** conforme a composição, seguindo a Ninja: **`SORVETE LIGHT`** para bases com pouca gordura ou pouco açúcar, ou com adoçantes (é o caso das receitas proteicas); outros programas para outras composições (ver [guia/creami.md](guia/creami.md)).
 - **Preenchimento alvo: ~470 ml**, nunca acima da **linha MAX (473 ml)**. Estime o volume com o método de [guia/creami.md](guia/creami.md) ("Regras do caderno") e mantenha a estimativa em até ~470 ml.
 - Separe sempre **orientação oficial da Ninja**, **prática de usuários** e **inferência**, usando as marcações de [guia/creami.md](guia/creami.md). A fonte prioritária para regras da máquina é a Ninja/SharkNinja.

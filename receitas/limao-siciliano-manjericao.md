@@ -10,7 +10,7 @@
 
 | Calorias | Proteína | Carboidratos | Gorduras | Fibras | Volume |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **~400 kcal** | **~49 g** | ~16 g | ~15 g | ~1 g | ~470 ml |
+| **~460 kcal** | **~49 g** | ~23 g | ~19 g | ~1 g | ~470 ml |
 
 > Estimativa, com margem de cerca de 5–10%. Whey conferido no rótulo; iogurte, leite, limão e manjericão com valores de tabela. Volume da base estimado.
 
@@ -18,7 +18,7 @@
 
 | Quantidade | Ingrediente |
 |---:|---|
-| 340 g | Iogurte natural integral, sem açúcar (2 potes de 170 g) |
+| 340 g | Iogurte natural integral Nestlé, sem açúcar (2 copos de 170 g) |
 | 65 ml | Leite integral |
 | 43 g | Whey Growth, sabor sorvete de creme |
 | 10 g | Manjericão fresco, só as folhas (~20 folhas grandes) |
@@ -47,7 +47,7 @@
 
 | Ingrediente | Quantidade | kcal | Prot. (g) | Carb. (g) | Gord. (g) | Fibras (g) | Origem |
 |---|---|--:|--:|--:|--:|--:|---|
-| Iogurte natural integral | 340 g | 173 | 13,9 | 6,5 | 10,2 | 0 | Tabela |
+| Iogurte natural integral Nestlé | 340 g | 235 | 13,6 | 13,6 | 13,9 | 0 | Tabela |
 | Leite integral | 65 ml | 39 | 2,0 | 3,1 | 2,0 | 0 | Tabela |
 | Whey | 43 g | 179 | 33,0 | 5,4 | 2,9 | 0 | Rótulo |
 | Manjericão fresco | 10 g | 2 | 0,3 | 0,1 | 0,1 | 0,2 | Tabela |
@@ -56,7 +56,7 @@
 | Eritritol | 1 colher de sopa | 0 | 0 | 0 | 0 | 0 | Tabela |
 | Goma xantana | ¼ de colher de chá | 1 | 0 | 0 | 0 | 0,7 | Estimado |
 | Sal | 1/16 de colher de chá | 0 | 0 | 0 | 0 | 0 | — |
-| **Total** | | **399** | **49,2** | **16,3** | **15,2** | **1,3** | |
+| **Total** | | **461** | **48,9** | **23,4** | **18,9** | **1,3** | |
 
 Valores de referência em [guia/ingredientes.md](../guia/ingredientes.md).
 
@@ -64,7 +64,7 @@ Valores de referência em [guia/ingredientes.md](../guia/ingredientes.md).
 
 - **O limão vem das raspas, mais do que do suco.** A receita oficial de sorvete proteico de limão da Ninja (Frosted Lemonade Protein Ice Cream) usa 2 colheres de chá de raspas e nenhum suco. **[Oficial Ninja]** Aqui o suco entra em pouca quantidade, só para dar o azedo.
 - **Base de iogurte para não talhar:** o iogurte já é acidificado, e o leite é só ~15% da parte láctea. Junto com o suco por último, em velocidade baixa, o risco de talhar é baixo. **[Inferência]** Usuários relatam frozen yogurt de limão com suco sem talhar. **[Prática de usuários]**
-- **340 g de iogurte = 2 potes de 170 g.** O leite integral completa o volume.
+- **340 g de iogurte = 2 copos de 170 g.** O leite integral completa o volume.
 - **Iogurte integral, e não desnatado:** a base tem pouca gordura e pouco açúcar; o iogurte desnatado tende a deixar o sorvete mais cristalizado. **[Prática de usuários]**
 - **Eritritol na base, e não só como ajuste:** a acidez pede mais doçura, e o eritritol deixa o sorvete menos duro.
 - **Manjericão cru, batido no liquidificador:** a receita oficial de sorbet de ervas da Ninja infunde as ervas em calda quente, o que exigiria fogão. **[Oficial Ninja]** Batido cru, o sabor fica mais fresco. A intensidade é a maior incerteza da receita: ajuste a quantidade a partir do primeiro teste.

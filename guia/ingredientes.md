@@ -15,12 +15,14 @@ Valores de referência usados nos cálculos nutricionais, ingredientes de marca 
 | Leite em pó desnatado | 100 g | 362 | 34,7 | 53,0 | 0,9 | 0 | Tabela |
 | Leite em pó integral | 100 g | 497 | 25,4 | 39,2 | 26,9 | 0 | Tabela |
 | Iogurte natural desnatado, sem açúcar | 100 g | 41 | 3,8 | 5,8 | 0,3 | 0 | Tabela |
-| Iogurte natural integral, sem açúcar | 100 g | 51 | 4,1 | 1,9 | 3,0 | 0 | Tabela |
+| Iogurte natural desnatado Nestlé, sem açúcar | 100 g | 31 | 3,6 | 4,1 | 0 | 0 | Tabela |
+| Iogurte natural integral Nestlé, sem açúcar | 100 g | 69 | 4,0 | 4,0 | 4,1 | 0 | Tabela |
 | Figo em calda Tozzi, drenado | 100 g | 174 | 0 | 44 | 0 | 4 | Rótulo |
 | Banana nanica madura | 100 g | 92 | 1,4 | 21,9 | 0,1 | 1,9 | Tabela |
 | Pêssego em calda zero adição de açúcar Schramm | 100 g | 23 | 0 | 5,7 | 0 | 0 | Rótulo |
 | Manga Palmer | 100 g | 72 | 0,4 | 17,8 | 0,2 | 1,6 | Tabela |
 | Morango | 100 g | 30 | 0,9 | 5,1 | 0,3 | 1,7 | Tabela |
+| Amora em calda Sabores de Prudentópolis, com a calda | 100 g | 277 | 0,8 | 56 | 0 | 3,7 | Rótulo |
 | Leite de coco tradicional | 100 ml | 190 | 1,2 | 2,2 | 19,5 | 0 | Estimado |
 | Coco ralado sem açúcar (desidratado) | 5 g | 33 | 0,3 | 0,4 | 3,2 | 0,8 | Tabela |
 | Cacau solúvel 100% Dr. Oetker | 100 g | 334 | 24 | 17 | 12 | 31 | Rótulo |
@@ -58,18 +60,20 @@ Valores de referência usados nos cálculos nutricionais, ingredientes de marca 
 - **Manga Palmer:** valor de tabela (TACO) para a variedade Palmer, ~72 kcal por 100 g. Um valor genérico de manga (~62 kcal) subestima ~15 kcal por pote.
 - **Leite semidesnatado Ninho Levinho:** versão comum (com lactose), longa vida. A embalagem ainda não foi conferida. O Levinho A2 e o leite em pó têm valores diferentes.
 - **Leite de coco tradicional:** marca ainda não definida. Valor estimado a partir de base colaborativa (FatSecret, Sococo: ~194 kcal por 100 ml, ~93% das calorias vindas da gordura). Varia bastante entre marcas e entre as versões tradicional e light; conferir no rótulo do produto usado.
-- **Iogurte natural integral:** valor da TACO. Rótulos de mercado costumam mostrar mais carboidrato (~4–5 g por 100 g); conferir no rótulo do produto usado.
+- **Iogurte natural Nestlé (integral e desnatado):** copos de 170 g (integral) e 160 g (desnatado), com valores de fichas de varejo e bases colaborativas; as embalagens ainda não foram conferidas. O integral substitui o valor da TACO (51 kcal e 1,9 g de carboidrato por 100 g), que subestimava o produto usado. Uma ficha, aparentemente de um rótulo anterior, traz 126 kcal por copo de 170 g do integral (em vez de ~117).
+- **Amora em calda Sabores de Prudentópolis:** rótulo por 100 g, usado como referência da **fruta com a calda** (as partes visíveis não informam peso drenado). Ingredientes: amoras e açúcar. As **277 kcal do rótulo não batem com os macros**, que dariam ~235 kcal; usamos o valor do rótulo, então a receita pode ter menos calorias do que o indicado.
 - **Cream cheese (light e tradicional):** estimados a partir de produtos típicos (~190 e ~290 kcal por 100 g). Variam bastante entre marcas.
 - **Limão-siciliano e manjericão:** valores típicos da USDA. Nas quantidades usadas, quase não pesam nas calorias.
 - **Coco ralado sem açúcar:** valor típico de coco desidratado (USDA: ~660 kcal por 100 g). Coco ralado **adoçado** ou **úmido** tem valores bem diferentes; conferir no rótulo.
 
 ### Fontes dos valores de tabela
 
-Conferidos em 2026-11-25 (morango e leite em pó integral em 2026-11-28; leite semidesnatado em 2026-12-01). Na TACO, a fibra foi descontada do carboidrato.
+Conferidos em 2026-11-25 (morango e leite em pó integral em 2026-11-28; leite semidesnatado e iogurtes Nestlé em 2026-12-01). Na TACO, a fibra foi descontada do carboidrato.
 
 | Ingrediente | Fonte |
 |---|---|
-| Iogurte natural integral | TACO, 4ª ed., "Iogurte, natural" (nº 448) |
+| Iogurte natural integral Nestlé | [Wireshape, GTIN 7891000177600](https://data.wireshape.com/registry/0x0000000000000000000000000000000000000000000000000007891000177600) (por 100 g), coerente com [Zaffari](https://www.zaffari.com.br/iogurte-natural-integral-nestle-170g-1005454/p) (117 kcal por copo de 170 g) |
+| Iogurte natural desnatado Nestlé | [Open Food Facts, 7891000073018](https://world.openfoodfacts.org/product/7891000073018) (por 100 g), coerente com [EncontraProduto](https://encontraproduto.com.br/ean/7891000073018/iogurte-desnatado-nestle-natural-160g.htm) (~50 kcal por copo de 160 g) |
 | Iogurte natural desnatado | TACO, 4ª ed., "Iogurte, natural, desnatado" (nº 449) |
 | Leite em pó desnatado | TACO, 4ª ed., "Leite, de vaca, desnatado, pó" (nº 456) |
 | Leite em pó integral | TACO, 4ª ed., "Leite, de vaca, integral, pó" (nº 459) |
@@ -111,6 +115,9 @@ Conferidos em 2026-11-25 (morango e leite em pó integral em 2026-11-28; leite s
 | Figo em calda | Tozzi, lata de 850 g (400 g drenado) | 2026-10-25 | [foto](rotulos/figo-em-calda-tozzi--2026-10-25.webp) |
 | Pêssego em calda zero adição de açúcar | Schramm (rótulo da fruta com a calda) | 2026-10-25 | [foto](rotulos/pessego-em-calda-zero-schramm--2026-10-25.jpg) |
 | Cacau solúvel 100% | Dr. Oetker (ingrediente único: cacau solúvel) | 2026-10-25 | [foto](rotulos/cacau-soluvel-dr-oetker--2026-10-25.jpg) |
+| Amora em calda | Sabores de Prudentópolis, vidro de 230 g (valor usado para a fruta com a calda) | 2026-12-01 | [foto](rotulos/amora-em-calda-sabores-de-prudentopolis--2026-12-01.jpg) |
+| Iogurte natural integral | Nestlé, copo de 170 g; embalagem a conferir | — | — |
+| Iogurte natural desnatado | Nestlé, copo de 160 g; embalagem a conferir | — | — |
 | Leite semidesnatado | Ninho Levinho comum (com lactose), longa vida, líquido; embalagem a conferir | — | — |
 | Leite de coco tradicional | Vidro de 200 ml; marca a definir | — | — |
 | Goma xantana | 80 mesh, 100% pura | — | — |

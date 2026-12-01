@@ -46,7 +46,7 @@ Valem para todas as receitas, de qualquer tipo:
 - Quantidades sempre em **g, ml, colher de chá ou colher de sopa**. Nunca "um pouco de". A "pitada" de sal é padronizada como **1/16 de colher de chá (~0,3 g)**.
 - **Colheres são colheres medidoras padrão, sempre rasas:** colher de chá = 5 ml; colher de sopa = 15 ml. Colheres de mesa variam muito. Quando a medida em colher for imprecisa para um ingrediente (como pós leves), a receita informa em gramas.
 - **Preenchimento alvo: ~470 ml por pote**, logo abaixo da linha MAX (473 ml). Se a base fizer muita espuma, deixe-a assentar antes de encher.
-- **Estimativa de volume das receitas:** soma de 1 ml por grama de fruta, iogurte e cream cheese; volume dos líquidos; ~0,75 ml por grama de whey; ~0,7 ml por grama de pós (leite em pó, cacau). É uma aproximação: confira no primeiro preparo. **[Inferência]**
+- **Estimativa de volume das receitas:** soma de 1 ml por grama de fruta, iogurte e cream cheese; volume dos líquidos; ~0,75 ml por grama de whey; ~0,7 ml por grama de pós (leite em pó, cacau); ~0,78 ml por grama de fruta usada com calda densa (~60% de sólidos), que pesa mais que a água. É uma aproximação: confira no primeiro preparo. **[Inferência]**
 - O programa segue a composição da receita, conforme a orientação da Ninja (ver "Programas").
 
 ### Receitas proteicas
@@ -64,7 +64,7 @@ Convenções das receitas feitas com whey (todas as atuais):
 - **Muito whey (~50–60 g por pote) deixa a textura mais seca e farelenta.** Contar com `RE-SPIN` + leite. **[Prática de usuários]**
 - **Bater o whey em velocidade baixa** e deixar a espuma assentar antes de encher o pote, porque a espuma ocupa volume. **[Prática de usuários]**
 - **Uma pitada pequena de sal** realça a doçura e o sabor da fruta. **[Prática comum]**
-- **Fruta em calda drenada:** contar só o peso da fruta, sem a calda.
+- **Fruta em calda drenada:** contar só o peso da fruta, sem a calda. Se a receita usar a calda de propósito, ela diz "com a calda", e o peso é o do conjunto.
 
 ### Alavancas de calorias
 

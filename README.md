@@ -10,10 +10,11 @@ Valores do **pote inteiro** (~470 ml), estimados. Se dividir o pote em porções
 
 | Receita | Tipo | kcal | Prot. | Carb. | Gord. | Fibras | Volume |
 |---|---|--:|--:|--:|--:|--:|--:|
+| [Amora com iogurte](receitas/amora-com-iogurte.md) | Frozen yogurt | 685 | 49 g | 84 g | 10 g | 5 g | 470 ml |
 | [Banana com cacau](receitas/banana-cacau.md) | Sorvete | 585 | 50 g | 70 g | 10 g | 8 g | 470 ml |
 | [Figo com cream cheese](receitas/figo-cream-cheese.md) | Sorvete | 660 | 49 g | 79 g | 15 g | 6 g | 470 ml |
 | [Figo com iogurte e limão-siciliano](receitas/figo-iogurte-limao.md) | Sorvete | 615 | 48 g | 80 g | 10 g | 6 g | 470 ml |
-| [Limão-siciliano com manjericão](receitas/limao-siciliano-manjericao.md) | Frozen yogurt | 400 | 49 g | 16 g | 15 g | 1 g | 470 ml |
+| [Limão-siciliano com manjericão](receitas/limao-siciliano-manjericao.md) | Frozen yogurt | 460 | 49 g | 23 g | 19 g | 1 g | 470 ml |
 | [Manga](receitas/manga.md) | Sorvete | 495 | 49 g | 47 g | 12 g | 3 g | 465 ml |
 | [Manga com coco](receitas/manga-com-coco.md) | Sorvete | 610 | 49 g | 48 g | 25 g | 4 g | 465 ml |
 | [Morango com leite em pó](receitas/morango-com-leite-em-po.md) | Sorvete | 495 | 49 g | 38 g | 15 g | 6 g | 470 ml |
